@@ -1,0 +1,159 @@
+<script type="text/javascript">  
+	atOptions = {  
+		'key' : '8c68b391c43d3d133bc72944597bce36',  
+		'format' : 'iframe',  
+		'height' : 60,  
+		'width' : 468,  
+		'params' : {}  
+	};  
+</script>  <script type="text/javascript" src="//www.highperformanceformat.com/8c68b391c43d3d133bc72944597bce36/invoke.js"></script>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Janmashtami</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        text-align: center;
+        background: radial-gradient(circle at top, #fff3e0, #ffcc80);
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+    img {
+        max-width: 90%;
+        height: auto;
+        margin-top: 15px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(255, 140, 0, 0.7);
+        animation: fadeIn 1.5s ease-in-out;
+    }
+    h1 {
+        color: #b71c1c;
+        animation: glow 1.5s infinite alternate;
+        margin-top: 10px;
+    }
+    @keyframes glow {
+        from { text-shadow: 0 0 15px gold; }
+        to { text-shadow: 0 0 30px orange; }
+    }
+    .input-box {
+        margin-top: 20px;
+    }
+    input {
+        padding: 10px;
+        font-size: 16px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    button {
+        background: #25D366;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-left: 8px;
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+    }
+    button img {
+        width: 20px;
+        height: 20px;
+    }
+    .sender {
+        font-size: 18px;
+        color: #333;
+        margin-top: 15px;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; }
+        to { opacity: 1; }
+    }
+</style>
+</head>
+<body>
+
+<img src="krishn.jpeg" alt="Krishna Image">
+<h1>🙏 Happy Janmashtami 🙏</h1>
+<div id="wishText"></div>
+
+<div class="input-box">
+    <input type="text" id="nameInput" placeholder="अपना नाम लिखें">
+    <button onclick="shareWhatsApp()">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"> शेयर करें
+    </button>
+</div>
+
+<div class="sender" id="senderName"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/fireworks-js@2/dist/fireworks.js"></script>
+<script>
+function getQueryParam(param) {
+    const urlParams = new URLSearchParams(window.location.search);
+    return urlParams.get(param);
+}
+
+window.onload = function() {
+    const fromName = getQueryParam('from');
+    if (fromName) {
+        document.getElementById('wishText').innerHTML = `<h2 style="color:green;">आपको ${fromName} की ओर से कृष्ण जन्माष्टमी की शुभकामनाएं 🎉</h2>`;
+        startFireworks();
+    }
+};
+
+function shareWhatsApp() {
+    const name = document.getElementById('nameInput').value.trim();
+    if (!name) {
+        alert("कृपया नाम डालें!");
+        return;
+    }
+    const baseUrl = window.location.origin + window.location.pathname;
+    const fullLink = `${baseUrl}?from=${encodeURIComponent(name)}`;
+    const message = `🙏 Happy Janmashtami from ${name} 🙏\n${fullLink}`;
+    const waLink = `https://wa.me/?text=${encodeURIComponent(message)}`;
+    window.open(waLink, '_blank');
+}
+
+function startFireworks() {
+    const container = document.createElement('div');
+    container.style.position = 'fixed';
+    container.style.top = '0';
+    container.style.left = '0';
+    container.style.width = '100%';
+    container.style.height = '100%';
+    container.style.pointerEvents = 'none';
+    document.body.appendChild(container);
+
+    const fireworks = new Fireworks(container, {
+        speed: 5,
+        acceleration: 1.05,
+        friction: 0.97,
+        gravity: 1.5,
+        particles: 250,
+        trace: 5,
+        explosion: 10,
+        hue: { min: 0, max: 360 },
+        delay: { min: 15, max: 30 }, // 3x ज्यादा फायरवर्क्स
+        rocketsPoint: 50,
+        opacity: 0.5
+    });
+    fireworks.start();
+}
+</script>
+
+</body>
+</html>
+<script type="text/javascript">  
+	atOptions = {  
+		'key' : '8c68b391c43d3d133bc72944597bce36',  
+		'format' : 'iframe',  
+		'height' : 60,  
+		'width' : 468,  
+		'params' : {}  
+	};  
+</script>  <script type="text/javascript" src="//www.highperformanceformat.com/8c68b391c43d3d133bc72944597bce36/invoke.js"></script>
